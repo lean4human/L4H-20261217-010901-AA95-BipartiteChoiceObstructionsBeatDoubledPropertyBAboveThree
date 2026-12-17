@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010901-AA95-BipartiteChoiceObstructionsBeatDoubledPropertyBAboveThree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a3a127d4e35cd09d07f48187b7f4663bef2a5a79adfa2baedc5481bd640722e4",
+      "source": {
+        "revision": "c35633df8442b1c244101d1b022f1c5b93d949c1",
+        "path": "README.md",
+        "sha256": "7b2e3040723e66f8b0af529cac83fb6a67d36f012e4bf0fbddb7664a3e1852d9",
+        "authors": [
+          "Denis Hanson",
+          "Gary MacGillivray",
+          "Bjarne Toft"
+        ],
+        "locator": "Section 3, Conclusion, printed p. 191 (PDF p. 9), first sentence, the basic question of strict inequality for every list size greater than three.",
+        "prior_credit": "Erdős, Rubin and Taylor proved the two-sided comparison and made the earlier large-list-size remark. Hanson, MacGillivray and Toft posed the stated uniform strict inequality and proved a recursive upper bound in Theorem 3."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $k>3$, is $n(k)<2m(k)$?\n\nErdős, Rubin and Taylor proved $m(k)\\le n(k)\\le 2m(k)$. Thus the known Property B estimates give the bounds $c\\,2^k\\sqrt{k/\\log k}\\le n(k)\\le C\\,k^2 2^k$ for some positive constants $c,C$ and all sufficiently large $k$.",
+          "title": "Hanson–MacGillivray–Toft question on strictness of the Property B bound above list size three",
+          "value": "The proposition decides whether the Property B upper bound is strict at every list size above the three-color equality case."
+        },
+        "zh": {
+          "statement": "对每个整数 $k>3$，是否都有 $n(k)<2m(k)$？\n\nErdős、Rubin 和 Taylor 证明了 $m(k)\\le n(k)\\le 2m(k)$。由性质 B 的已知估计可得，对某些正常数 $c,C$ 及所有充分大的 $k$，有 $c\\,2^k\\sqrt{k/\\log k}\\le n(k)\\le C\\,k^2 2^k$。",
+          "title": "Hanson–MacGillivray–Toft 关于列表大小超过三时性质 B 严格上界的问题",
+          "value": "这个命题检验三色列表的取等情形之后，性质 B 上界是否对每个列表大小都严格成立。"
+        }
+      }
+    }
+  }
 }
